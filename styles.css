@@ -100,7 +100,7 @@ h2 .rw > span { display: inline-block; }
 }
 .logo { display: inline-flex; align-items: center; gap: 12px; flex: none; }
 .logo-mark { height: 34px; width: auto; }
-.logo-word { height: 17px; width: auto; transform-origin: left center; }
+.logo-word { height: 11px; width: auto; transform-origin: left center; }
 
 .links { position: relative; display: flex; gap: 4px; margin-left: auto; }
 .links a {
@@ -313,14 +313,14 @@ h1 .w { display: inline-block; }
   .ticket > div:last-child { border-left: 1px solid var(--line-2); }
   .logo { gap: 9px; }
   .logo-mark { height: 28px; }
-  .logo-word { height: 14px; }
+  .logo-word { height: 9px; }
   .who-list { grid-template-columns: 1fr; }
   .seal-svg .lk-t { display: none; }
 }
 @media (max-width: 350px) {
   .logo { gap: 7px; }
   .logo-mark { height: 24px; }
-  .logo-word { height: 12px; }
+  .logo-word { height: 8px; }
   .btn-nav { padding: 0 10px; font-size: 12.5px; }
 }
 @media (prefers-reduced-motion: reduce) {

@@ -1,4 +1,4 @@
-/* DenovA Chain — sayfa etkileşimleri (hero 3D sahnesi index.html içindeki modülde) */
+/* EVERMARK — sayfa etkileşimleri (hero 3D sahnesi index.html içindeki modülde) */
 (() => {
   gsap.registerPlugin(ScrollTrigger);
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
