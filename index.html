@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>EVERMARK — Every vial's journey, sealed on the ledger</title>
+  <title>EV3RMARK — Every vial's journey, sealed on the ledger</title>
   <meta name="theme-color" content="#0B0E15">
-  <meta name="description" content="EVERMARK records every handoff of high-value medicines from factory to hospital on a private Hyperledger Fabric network. A shipment that skips a step is rejected on the spot.">
+  <meta name="description" content="EV3RMARK records every handoff of high-value medicines from factory to hospital on a private Hyperledger Fabric network. A shipment that skips a step is rejected on the spot.">
   <link href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@300,400,500,600&display=swap" rel="stylesheet">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&family=Martian+Mono:wdth,wght@75..112.5,300..500&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="icon" type="image/png" href="assets/ev3rmark-icon.png">
   <link rel="stylesheet" href="styles.css">
   <script type="importmap">
     {
@@ -27,9 +27,8 @@
 
 <header class="nav" id="nav">
   <div class="nav-inner">
-    <a class="logo" href="#top" aria-label="EVERMARK home">
-      <img class="logo-mark" src="assets/evermark-mark.png" alt="" width="576" height="354">
-      <img class="logo-word" src="assets/evermark-wordmark.png" alt="EVERMARK" width="995" height="70">
+    <a class="logo" href="#top" aria-label="EV3RMARK home">
+      <img class="logo-img" src="assets/ev3rmark-logo.png" alt="EV3RMARK" width="1344" height="669">
     </a>
     <nav class="links" aria-label="Main">
       <span class="links-pill" aria-hidden="true"></span>
@@ -63,7 +62,7 @@
   <div class="copy">
     <p class="status"><span class="dot" aria-hidden="true"></span>channel tubitak3 live, latest block <b id="st-block">#1040</b></p>
     <h1 id="headline">Every vial's journey,<br> sealed on the ledger.</h1>
-    <p class="sub">EVERMARK records every handoff of high-value medicines, like the SMA therapy nusinersen, from factory to hospital on a private Hyperledger Fabric network. A box that skips the warehouse and jumps straight to shipping is rejected on the spot.</p>
+    <p class="sub">EV3RMARK records every handoff of high-value medicines, like the SMA therapy nusinersen, from factory to hospital on a private Hyperledger Fabric network. A box that skips the warehouse and jumps straight to shipping is rejected on the spot.</p>
     <div class="actions">
       <a class="btn btn-solid" href="#contact">Request a demo</a>
       <a class="text-link" href="#how">See how it works</a>
@@ -194,8 +193,8 @@
 
 <footer class="foot">
   <div class="wrap foot-row">
-    <img class="foot-logo" src="assets/evermark-logo.png" alt="EVERMARK" width="995" height="459" loading="lazy">
-    <span>© 2026 EVERMARK</span>
+    <img class="foot-logo" src="assets/ev3rmark-logo.png" alt="EV3RMARK" width="1344" height="669" loading="lazy">
+    <span>© 2026 EV3RMARK</span>
   </div>
 </footer>
 
@@ -297,7 +296,7 @@ const front = canvas(1024, 1720, (ctx, w, h) => {
   ctx.font = font(400, 32); ctx.fillText("Store refrigerated. Do not freeze.", 230, band + 168);
   ctx.font = font(400, 24, "Martian Mono"); ctx.fillText("TRACKED BY", 80, h - 70);
   const tw = ctx.measureText("TRACKED BY").width;
-  ctx.font = font(600, 34); ctx.letterSpacing = "3px"; ctx.fillText("EVERMARK", 80 + tw + 18, h - 69);
+  ctx.font = font(600, 34); ctx.letterSpacing = "3px"; ctx.fillText("EV3RMARK", 80 + tw + 18, h - 69);
 });
 
 const side = canvas(776, 1716, (ctx, w, h) => {

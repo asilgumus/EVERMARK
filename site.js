@@ -1,4 +1,4 @@
-/* EVERMARK — sayfa etkileşimleri (hero 3D sahnesi index.html içindeki modülde) */
+/* EV3RMARK — sayfa etkileşimleri (hero 3D sahnesi index.html içindeki modülde) */
 (() => {
   gsap.registerPlugin(ScrollTrigger);
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -46,7 +46,7 @@
       .timeline({ paused: true, defaults: { duration: 0.7, ease: "power3.inOut" } })
       .to(inner, {
         maxWidth: s ? 1440 : 1080,
-        height: s ? 58 : 62,
+        height: s ? 68 : 76,
         marginTop: s ? 10 : 14,
         paddingLeft: 16,
         paddingRight: s ? 6 : 11,
@@ -54,8 +54,7 @@
         borderColor: "rgba(255, 255, 255, 0.08)",
         boxShadow: "0 24px 60px -24px rgba(0, 0, 0, 0.7)",
       })
-      .to(".logo-mark", { height: s ? 26 : 28 }, 0)
-      .to(".logo-word", { scale: 0.9 }, 0)
+      .to(".logo-img", { height: s ? (innerWidth <= 350 ? 48 : 54) : 62 }, 0)
       .to(".nav-progress", { opacity: 1, duration: 0.3 }, 0.4);
     compactTl.progress(p);
   }
